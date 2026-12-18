@@ -1,0 +1,17 @@
+{
+  "name": "sql-vector-pgvector-hybrid-search",
+  "displayName": "Hybrid Semantic and Full-Text Search Using pgvector and HNSW (Tìm kiếm Ngữ nghĩa và Toàn văn Kết hợp với pgvector và HNSW)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-vector-pgvector-hybrid-search",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hybrid Semantic and Full-Text Search Using pgvector and HNSW | Tìm kiếm Ngữ nghĩa và Toàn văn Kết hợp với pgvector và HNSW - Xây dựng tìm kiếm ngữ nghĩa kết hợp từ khóa độ trễ thấp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-vector-pgvector-hybrid-search (Tìm kiếm Ngữ nghĩa và Toàn văn Kết hợp với pgvector và HNSW) to my current task",
+    "Validate inputs and checklist for sql-vector-pgvector-hybrid-search"
+  ]
+}
